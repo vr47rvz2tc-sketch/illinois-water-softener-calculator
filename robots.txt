@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vr47rvz2tc-sketch.github.io/illinois-water-softener-calculator/sitemap.xml
